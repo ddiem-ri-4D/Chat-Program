@@ -1,121 +1,113 @@
 <div align="center">
-  
+
   # Chat App Program
 
 </div>
 
-## 1. Thông tin cá nhân:
+## 1. Project Setup
 
-**MSSV**: ******
-
-**Họ và tên**: Phạm Nguyễn Mỹ Diễm
-
-**Email**: ******@student.hcmus.edu.vn
-
-## 2. Hướng dẫn setup project.
-
-- Yêu cầu môi trường:
+- Environment requirements:
 
   > **Java**: openjdk-16 version "16.0.1"
 
-  > **Hệ điều hành**: Window 10 (ở mọi phiên bản), Ubuntu 20.04.2 LTS x86_64, MacOS chưa thử nghiệm.
+  > **Operating system**: Windows 10 (all versions), Ubuntu 20.04.2 LTS x86_64. Not yet tested on macOS.
 
-  > **IDE**: Khuyến khích IntelliJ.
+  > **IDE**: IntelliJ IDEA is recommended.
 
-- Run Project:
+- Running the project:
 
-  Sau khi tải về file `20424013_Chat.zip`, tiến hành giải nén ra được folder là `20424013_Chat`, vào folder là `20424013_Chat`:
+  Download and extract `Chat.zip`, then open the extracted `Chat` folder and use one of these methods:
 
-  > **Cách 1**: Vào thư mục **Source** &#8594; Open Folder as IntelliJ IDEA Project.
+  > **Option 1**: Go to the **Source** folder &#8594; Open Folder as IntelliJ IDEA Project.
 
-  > **Cách 2**: Run IntelliJ IDEA App &#8594; kéo thư mục **Source** vào.
+  > **Option 2**: Launch IntelliJ IDEA &#8594; drag the **Source** folder into it.
 
-## 3. Liệt kê các chức năng của project:
+## 2. Features
 
-- Đăng ký tài khoản.
-- Đăng nhập với tài khoản đã đăng ký.
+- Register an account.
+- Log in with a registered account.
 - Chat.
-- Chat cùng lúc với nhiều người (mở nhiều cửa sổ).
-- Chat group.
-- Gửi file và nhận file.
-- Gửi hình và nhận hình (nhưng không hiển thị trong khung chat).
+- Chat with multiple people at once (in multiple windows).
+- Group chat.
+- Send and receive files.
+- Send and receive images (images are not displayed in the chat window).
 
-## 4. Trình bày các chức năng:
+## 3. Demo
 
-- Chương trình sau khi mở từ folder **Source**.
+- The program after opening it from the **Source** folder.
 
 ![](https://i.imgur.com/L61tX1l.png)
 
-- Sau đó Run hàm `'Main'`.
+- Run the `Main` function.
 
 ![](https://i.imgur.com/MTEUnUr.png)
 
-- Ta được giao diện `LOGIN` &#8594; chọn `Register` để Đăng kí tài khoản.
+- On the `LOGIN` screen, select `Register` to create an account.
 
 ![](https://i.imgur.com/Ql3528m.png)
 
-- Giao điện `Đăng kí tài khoản` &#8594; Điền thông tin tài khoản cần đăng kí.
+- On the registration screen, fill in the account information.
 
 ![](https://i.imgur.com/g1iRRJb.png)
 
-- Thử điền một số thông tin không hợp lệ.
+- Try entering some invalid information.
 
 ![](https://i.imgur.com/ttwuXqj.png)
 
 ![](https://i.imgur.com/N1VmLeC.png)
 
-- Đăng kí tài khoản thành công -> Điền thông tin `Login` với tài khoản đã đăng kí.
+- After registering successfully, log in with the new account.
 
 ![](https://i.imgur.com/6IBJ6qa.png)
 
 ![](https://i.imgur.com/Ibl75L2.png)
 
-- Thử với `Login` tài khoản không đúng.
+- Try logging in with incorrect account details.
 
 ![](https://i.imgur.com/gXroQ0M.png)
 
-- `Login` thành công -> Giao diện Chat hiện lên.
+- After a successful login, the chat screen appears.
 
-  - Hiện tại chỉ có 1 mình user `mydiem` nên danh sách online không có ai.
+  - Only `user1` is online at this point, so the online list is empty.
     ![](https://i.imgur.com/7ljCLlE.png)
 
-- Kích vào `Chat Group` cũng không hoạt động.
+- Clicking `Chat Group` does nothing yet.
 
 ![](https://i.imgur.com/O87nxfb.png)
 
-- Tương tự, đăng kí thêm 1 tài khoản với user là `thuyduong`.
+- Register a second account, `user2`.
 
 ![](https://i.imgur.com/8xhYzbW.png)
 
-- Thực hiện `Chat` giữa 2 user.
+- Chat between the two users.
 
 ![](https://i.imgur.com/vZsfmdv.png)
 
-- Đăng kí thêm `user` và thực hiện `Chat` với nhiều cửa sổ.
+- Register more users and chat in multiple windows.
 
 ![](https://i.imgur.com/CpoB62O.png)
 
-- Gởi file từ thư mục ổ `D...`
+- Send a file from drive `D`.
 
 ![](https://i.imgur.com/LjEfXgb.png)
 
 ![](https://i.imgur.com/aciWq8F.png)
 
-- Sau đó Download về ở `Desktop`.
+- Download the file to the `Desktop`.
 
 ![](https://i.imgur.com/JYxTguC.png)
 
-- Downloaded thành công.
+- The file is downloaded successfully.
 
 ![](https://i.imgur.com/oMsbHQR.png)
 
 ![](https://i.imgur.com/PZWStDw.png)
 
-- Open file đã Download.
+- Open the downloaded file.
 
 ![](https://i.imgur.com/KHMeCC1.png)
 
-- Thực hiện `Chat Group` &#8594; Chọn user để tạo Group.
+- To start a group chat, select the users to add to the group.
 
 ![](https://i.imgur.com/M39ocAt.png)
 
@@ -123,10 +115,10 @@
 
 ![](https://i.imgur.com/AWU4IlJ.png)
 
-- Có thể gởi file là Hình ảnh, nhưng không hiển thị được hình ảnh lên khung Chat.
+- Image files can be sent, but they are not displayed in the chat window.
 
 ![](https://i.imgur.com/eP5sC0S.png)
 
-- Ảnh sau khi Download.
+- The image after downloading.
 
 ![](https://i.imgur.com/yxiO92y.png)
